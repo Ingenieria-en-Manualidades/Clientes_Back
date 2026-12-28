@@ -21,6 +21,7 @@ use App\Http\Controllers\SurveyController;
 use App\Http\Controllers\PrivacyPolicyController;
 use App\Http\Controllers\ScheduledDetailController;
 use App\Http\Controllers\DetailedAssemblyController;
+use App\Http\Controllers\OrdenProduccionController;
 use App\Http\Controllers\Admon\DashboardController;
 
 // Authentication Routes
@@ -72,6 +73,8 @@ Route::get('/scheduled-detail', [ScheduledDetailController::class, 'index']);
 Route::post('/detailed-assembly/preview', [DetailedAssemblyController::class, 'previewExcel']);
 Route::post('/detailed-assembly/store', [DetailedAssemblyController::class, 'store']);
 Route::get('/detailed-assembly', [DetailedAssemblyController::class, 'index']);
+Route::post('/orden-produccion/preview', [OrdenProduccionController::class, 'preview']);
+Route::post('/orden-produccion/store', [OrdenProduccionController::class, 'store']);
 
 // Permission Routes
 Route::get('/getListPermissions', [PermissionController::class, 'getListPermissions']);
